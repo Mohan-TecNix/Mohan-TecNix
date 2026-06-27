@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Embedded+Systems+Developer;IoT+Developer;ESP32+%7C+ESP8266+%7C+ARM+%7C+8051;C+Programmer;Python+Developer;Building+Real+Time+IoT+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Embedded+Systems+Developer;IoT+Developer;ESP32+%7C+ESP8266+%7C+ARM+%7C+8051;C+Programmer;Building+Real+Time+IoT+Solutions" />
 </p>
 
 ---
